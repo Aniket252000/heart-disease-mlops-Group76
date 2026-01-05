@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow (keep models, ignore temp)
+mlruns/.trash/
+
+# OS files
+.DS_Store
+Thumbs.db
